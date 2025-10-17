@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Email Cleaner by SWC</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>Email Cleaner by SWC</h1>
+      <p class="tagline">Paste. Clean. Export. No fuss data hygiene for teams.</p>
+    </header>
+
+    <section class="controls card">
+      <div class="grid three toggles">
+        <label class="toggle">
+          <input type="checkbox" id="lowercase" checked/>
+          <span>Lowercase emails</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="removeEmpty" checked/>
+          <span>Remove empty rows</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="removeDuplicates" checked/>
+          <span>Remove duplicates</span>
+        </label>
+      </div>
+
+      <div class="grid three toggles">
+        <label class="toggle">
+          <input type="checkbox" id="stripGmailPlus" checked/>
+          <span>Strip Gmail plus tags</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="collapseGmailDots" checked/>
+          <span>Collapse Gmail dots</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="keepInvalid"/>
+          <span>Keep invalid emails</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="io card">
+      <div class="grid two">
+        <div class="pane">
+          <div class="pane-title">Paste contacts here</div>
+          <textarea id="input" placeholder="One contact per line. Names are fine. We will detect the first email address on each line."></textarea>
+          <div class="hint">Tip: Paste raw exports from spreadsheets or forms. Nothing leaves your browser.</div>
+        </div>
+        <div class="pane">
+          <div class="pane-title">Cleaned output</div>
+          <textarea id="output" readonly placeholder="Your cleaned emails will appear here, one per line."></textarea>
+          <div class="stats"><span id="count">0</span> contacts</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="cleanBtn" class="btn primary">Clean emails</button>
+        <button id="copyBtn" class="btn">Copy</button>
+        <button id="downloadCsvBtn" class="btn">Download CSV</button>
+        <button id="downloadXlsBtn" class="btn">Download Excel</button>
+        <button id="resetBtn" class="btn subtle">Reset</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Built for real world workflows. No data leaves your browser.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
