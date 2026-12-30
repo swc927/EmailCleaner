@@ -13,3 +13,7 @@ Paste a messy list and get a clean email list. Options include lowercasing, remo
 - Gmail normalisation applies only to gmail.com and googlemail.com to avoid altering other domains.
 - Excel download is an HTML table that opens in Excel, so you avoid heavy libraries.
 - No data leaves your browser.
+
+## Tool update
+
+Export cleaned emails as a plain text list for reuse.
